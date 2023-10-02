@@ -4,7 +4,7 @@ Ik heb met behulp van grid-template-areas de lay out benoemd. daarna heb ik met 
 bij de eerste layout vulde ik nog alles manual in bij grid-template-areas. maar dat vond ik niet efficient genoeg dus had Dorien me bij layout 2 uitgelegd hoe de rows en columns werkte in combinatie met fr waardoor alles een stuk sneller ging.
 
 
-hieronder is een voorbeeld van layout 8, die ook te zien is in mijn schets. ik heb een grid-template-area gebruikt en voor elke header of nav etc. heb ik een fr neergezet. die zorgt voor de % aan oppervlakte op het scherm. dus bij grid-template-columns staat 1fr 1fr 1fr dus is elke fr 33%. bij de grid-template-rows staat 1fr 3fr, dus is de 1fr 25% van de height en de 3fr is 75% van de height.
+Hieronder is een voorbeeld van layout 8, die ook te zien is in mijn schets. ik heb een grid-template-area gebruikt en voor elke header of nav etc. heb ik een fr neergezet. die zorgt voor de % aan oppervlakte op het scherm. dus bij grid-template-columns staat 1fr 1fr 1fr dus is elke fr 33%. bij de grid-template-rows staat 1fr 3fr, dus is de 1fr 25% van de height en de 3fr is 75% van de height.
 ```
       body {
         display: grid;
@@ -15,7 +15,29 @@ hieronder is een voorbeeld van layout 8, die ook te zien is in mijn schets. ik h
         "nav main footer";
       }
 ```
+Daarnaast heb ik bij elke layout dezelfde basis gebruikt bij de header, nav, main en de footer:
 
+```
+      header {
+        grid-area: header;
+        background: purple;
+      }
+
+      nav {
+        grid-area: nav;
+        background: green;
+      }
+
+      main {
+        grid-area: main;
+        background: blue;
+      }
+
+      footer {
+        grid-area: footer;
+        background: pink;
+      }
+```
 
 ![schetsen basic layout 1](https://github.com/koeenm/layout-in-css/assets/144009715/4ce9fd6c-ccc4-4076-bcdb-98a6a2060817)
 ![schetsen basic layout 2](https://github.com/koeenm/layout-in-css/assets/144009715/048eeb2e-2970-4623-a38b-31271c368195)
