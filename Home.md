@@ -3,6 +3,8 @@ Layout in CSS
 Ik heb met behulp van grid-template-areas de lay out benoemd. daarna heb ik met grid-template-rows en grid-template-columns de grootte van elk oppervlak bepaald met behulp van fr. ik heb over het algemeen bij de basic layouts dezelfde technieken gebruikt.
 bij de eerste layout vulde ik nog alles manual in bij grid-template-areas. maar dat vond ik niet efficient genoeg dus had Dorien me bij layout 2 uitgelegd hoe de rows en columns werkte in combinatie met fr waardoor alles een stuk sneller ging.
 
+
+hieronder is een voorbeeld van layout 8, die ook te zien is in mijn schets. ik heb een grid-template-area gebruikt en voor elke header of nav etc. heb ik een fr neergezet. die zorgt voor de % aan oppervlakte op het scherm. dus bij grid-template-columns staat 1fr 1fr 1fr dus is elke fr 33%. bij de grid-template-rows staat 1fr 3fr, dus is de 1fr 25% van de height en de 3fr is 75% van de height.
 ```
       body {
         display: grid;
