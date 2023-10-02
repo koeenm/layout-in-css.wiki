@@ -1,5 +1,5 @@
 Layout in CSS
 
-![schetsen advancedlayout 1](https://github.com/koeenm/layout-in-css/assets/144009715/8a84d357-1fe0-488f-9cf7-342d89a97187 width="500px" height="500px")
-![schetsen basic layout 2](https://github.com/koeenm/layout-in-css/assets/144009715/d9917d75-7b33-490a-a30b-eeb6590e87c2 width="500px" height="500px")
-![schetsen basic layout 1](https://github.com/koeenm/layout-in-css/assets/144009715/9b0d112a-9929-494f-96a2-307f135b83e2 width="500px" height="500px")
+![schetsen advancedlayout 1](https://github.com/koeenm/layout-in-css/assets/144009715/663cf837-e4d9-48a4-9469-97a7876f4445)
+![schetsen basic layout 2](https://github.com/koeenm/layout-in-css/assets/144009715/048eeb2e-2970-4623-a38b-31271c368195)
+![schetsen basic layout 1](https://github.com/koeenm/layout-in-css/assets/144009715/4ce9fd6c-ccc4-4076-bcdb-98a6a2060817)
