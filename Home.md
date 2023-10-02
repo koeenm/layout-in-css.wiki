@@ -58,8 +58,8 @@ Bij de eerste advanced kwam ik gelijk even stil te staan. Maar na wat hulp van D
 ```
 De "." staat voor een leeg oppervlakte
 
-<img src="https://i.imgur.com/X3swFD1.jpg" alt="Schetsen basic layout 1" width="200px"> 
-<img src="https://i.imgur.com/LCe6wTv.jpg" alt="Schetsen basic layout 2" width="200px"> 
-<img src="https://i.imgur.com/LlUGQ3x.jpg" alt="Schetsen advanced layout 1" width="200px">
+<img src="https://i.imgur.com/X3swFD1.jpg" alt="Schetsen basic layout 1" width="400px"> 
+<img src="https://i.imgur.com/LCe6wTv.jpg" alt="Schetsen basic layout 2" width="400px"> 
+<img src="https://i.imgur.com/LlUGQ3x.jpg" alt="Schetsen advanced layout 1" width="400px">
 
 
