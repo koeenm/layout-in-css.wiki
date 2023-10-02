@@ -3,7 +3,7 @@ Layout in CSS
 Ik heb met behulp van grid-template-areas de lay out benoemd. daarna heb ik met grid-template-rows en grid-template-columns de grootte van elk oppervlak bepaald met behulp van fr. ik heb over het algemeen bij de basic layouts dezelfde technieken gebruikt.
 bij de eerste layout vulde ik nog alles manual in bij grid-template-areas. maar dat vond ik niet efficient genoeg dus had Dorien me bij layout 2 uitgelegd hoe de rows en columns werkte in combinatie met fr waardoor alles een stuk sneller ging.
 
-''' 
+''' CSS
       body {
         display: grid;
         grid-template-columns: 1fr 1fr 1fr;
