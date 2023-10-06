@@ -5,7 +5,7 @@ bij de eerste layout vulde ik nog alles manual in bij grid-template-areas. maar 
 
 
 Hieronder is een voorbeeld van layout 8, die ook te zien is in mijn schets. ik heb een grid-template-area gebruikt en voor elke header of nav etc. heb ik een fr neergezet. die zorgt voor de % aan oppervlakte op het scherm. dus bij grid-template-columns staat 1fr 1fr 1fr dus is elke fr 33%. bij de grid-template-rows staat 1fr 3fr, dus is de 1fr 25% van de height en de 3fr is 75% van de height.
-```
+```CSS
       body {
         display: grid;
         grid-template-columns: 1fr 1fr 1fr;
